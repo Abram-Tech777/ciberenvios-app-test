@@ -1,0 +1,10 @@
+Prueba de rendimiento - QuickPizza
+
+Servicio: https://quickpizza.grafana.com/api/quotes
+Configuración: 10 usuarios, subida de 10 segundos y 5 repeticiones por usuario.
+
+Resultados:
+- Peticiones ejecutadas: 50
+- Tiempo de respuesta promedio: 179.92 ms
+- Porcentaje de error: 0.00 % (0 errores)
+- Código de respuesta: 200 en todas las peticiones.
